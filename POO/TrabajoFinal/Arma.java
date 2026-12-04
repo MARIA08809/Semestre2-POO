@@ -1,13 +1,14 @@
-package TrabajoFinal;
-
 public class Arma {
     public static final Arma[] ARMAS = {
-        new Arma("Espada de luz", 8),
-        new Arma("Baston arcano", 6),
-        new Arma("Garras de fuego", 9),
-        new Arma("Hacha de trueno", 10),
-        new Arma("Arco de hielo", 7),
-        new Arma("Daga sombria", 5)
+        new Arma("Espada Solar", 8),
+        new Arma("Hacha del Trueno", 10),
+        new Arma("Lanza Sagrada", 6),
+        new Arma("Baston Arcano", 6),
+        new Arma("Grimorio Prohibido", 10),
+        new Arma("Orbe de Cristal", 8),
+        new Arma("Garras de Obsidiana", 7),
+        new Arma("Cola de Fuego", 9),
+        new Arma("Colmillos Helados", 8)
     };
 
     private String nombre;
@@ -24,10 +25,5 @@ public class Arma {
 
     public int getDano() {
         return dano;
-    }
-
-    @Override
-    public String toString() {
-        return nombre + " (+" + dano + " de dano)";
     }
 }
