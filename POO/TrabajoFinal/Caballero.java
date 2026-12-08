@@ -17,7 +17,7 @@ public class Caballero extends Personaje {
 
         System.out.println(getNombre() + " (Caballero) ataca a " + oponente.getNombre() + " con " + armaUsada.getNombre() + ".");
         if (valor > 0) {
-            System.out.println(getNombre() + " se crece ante el dolor: su VALOR le da +" + valor + " de dano.");
+            System.out.println(getNombre() + " se crece su VALOR le da +" + valor + " de dano.");
             dano += valor;
         }
         if (rand.nextInt(100) < 25) { // 25% de probabilidad de salto
