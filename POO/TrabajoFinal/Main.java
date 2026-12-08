@@ -2,7 +2,6 @@ import java.util.Scanner;
 
 public class Main {
 
-    // Arreglos de personajes y su descripcion (misma posicion en ambos)
     private static final String[] PERSONAJES = { "Caballero", "Dragon", "Hechicero" };
     private static final String[] DESCRIPCIONES = {
         "Vida 120, defensa 5, salta. Cualidad: VALOR",
@@ -10,7 +9,7 @@ public class Main {
         "Vida 80, lanza hechizos. Cualidad: SABIDURIA"
     };
 
-    // Devuelve la posicion del texto en la lista (o 0 si no existe)
+    // Devuelve la posicion del texto en la lista
     private static int buscar(String texto, String[] lista) {
         for (int i = 0; i < lista.length; i++) {
             if (lista[i].equalsIgnoreCase(texto.trim())) {
@@ -21,7 +20,7 @@ public class Main {
         return 0;
     }
 
-    // Lee los datos del jugador igual que en el PDF: con Scanner y nextLine()
+    // Lee los datos del jugador con Scanner y nextLine()
     private static Personaje crearJugador(Scanner scanner, int numero, String[] nombresArmas) {
         System.out.print("Introduce el nombre del jugador " + numero + ": ");
         String nombre = scanner.nextLine();
